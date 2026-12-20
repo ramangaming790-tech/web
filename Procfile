@@ -1,1 +1,1 @@
-worker: python3 v19.py
+worker: python3 tgspm.py
