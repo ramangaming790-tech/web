@@ -20,7 +20,7 @@ OWNER_ID = _owner_in if _owner_in.isdigit() else "1231812641799012425"
 print("\033[93m[?] ENTER BOT TOKEN ONE PER LINE ")
 print("   PRESS ENTER WHEN ITS DONE.\033[0m")
 
-BOT_TOKENS = [os.getenv("TOKEN1")
+BOT_TOKENS = [os.getenv("TOKEN1")]
 
 if not BOT_TOKENS:
     print("\033[91m[!] NO TOKENS ENTERED \033[0m")
